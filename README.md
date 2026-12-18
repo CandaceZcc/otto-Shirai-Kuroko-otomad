@@ -1,10 +1,10 @@
 # 白井嘿子_调音研究
 
+**[▶ 进入在线研究站](https://shirai-audio-lab.blondecream2.chatgpt.site/)**　·　[听三曲合辑](https://shirai-audio-lab.blondecream2.chatgpt.site/play/?case=1&part=1)　·　[看高频素材](https://shirai-audio-lab.blondecream2.chatgpt.site/?tab=freq)　·　[下载全部笔记和表格](https://shirai-audio-lab.blondecream2.chatgpt.site/files/research.zip)　·　[在本机运行](#在本机运行)
+
 作为动物园调音活化石，[白井嘿子_](https://space.bilibili.com/1452288348/video)从21年至今调音风格自成一派，始终如一地为我们放送精美绝伦的小孩音电锯砍大树开水烫老鼠。
 
 我想研究，**是什么构成了白井嘿子的调音风格？** 我主要从技法对照和素材使用频率两方面进行统计，呈现到了[【这个站点】](https://shirai-audio-lab.blondecream2.chatgpt.site/)里。
-
-[听三曲合辑](https://shirai-audio-lab.blondecream2.chatgpt.site/play/?case=1&part=1)　·　[看高频素材](https://shirai-audio-lab.blondecream2.chatgpt.site/?tab=freq)　·　[下载全部笔记和表格](https://shirai-audio-lab.blondecream2.chatgpt.site/files/research.zip)　·　[在本机运行](#在本机运行)
 
 ## 技法对照
 
