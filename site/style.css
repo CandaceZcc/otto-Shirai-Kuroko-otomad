@@ -85,6 +85,14 @@ h1{font-size:1.54rem;line-height:1.4;font-weight:650;letter-spacing:0;color:#181
 #stats b{color:#18191c;font:600 1.12rem/1.35 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
 #stats span{font-size:.85rem;color:var(--muted)}.up{display:flex;align-items:center;justify-content:center;gap:7px;background:#fb7299;color:#fff;white-space:nowrap;padding:7px 17px;border-radius:7px;font-size:.93rem;font-weight:500}
 .up:hover{background:#fc8aaa;text-decoration:none}
+.profile-links{display:flex;gap:10px;flex:none}
+.github{background:#24292f}
+.github:hover{background:#424a53}
+@media(max-width:1050px){.profile-links{gap:6px}.profile-links .up{padding-inline:10px}}
+@media(max-width:950px){.profile-links{margin-left:auto}}
+@media(max-width:650px){.profile-links .up{padding-inline:7px}.github span span{display:none}}
+@media(max-width:385px){.profile-links .github svg{display:block}.github span{display:none}}
+@media(max-width:350px){header .brand{gap:6px}header .brand img{width:32px;height:32px}header .byline{gap:3px}.profile-links{gap:4px}.profile-links .up{padding-inline:6px}}
 nav{gap:clamp(17px,2.5vw,42px);border:0;flex-wrap:nowrap}
 nav button{display:flex;align-items:center;justify-content:center;gap:7px;font-size:1rem;font-weight:500;color:#18191c;padding:14px 0 13px;position:relative;border:none}
 nav button.on,nav button:hover{color:#00a1d6;background:none}nav button.on:after{content:"";height:3px;position:absolute;bottom:-1px;left:1px;right:1px;background:var(--blue);border-radius:4px}
